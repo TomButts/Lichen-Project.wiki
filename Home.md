@@ -10,4 +10,4 @@ The tools in this project facilitate the following processes:
 
 A top level guide to the possible classification approaches using these tools can be found in the [[about section|About This Project]].
 
-An overview of how to run the tools and the required dependencies can be found in the [[setup guide|Project Setup Guide]].
+An overview of how to run the tools and the required dependencies can be found in the [[setup guide|Setup Guide]].
