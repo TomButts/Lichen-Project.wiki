@@ -1,4 +1,0 @@
-# General Approach
-
-# Dependencies
-
