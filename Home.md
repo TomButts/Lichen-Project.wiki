@@ -2,7 +2,7 @@ The tools in this project were originally created in order to research the effec
 
 The tools in this project facilitate the following processes:
 
-[Feature extraction](Feature Extraction)
+* [[Feature extraction|Feature Extraction]]
 * Image augmentation and rescaling
 * Image segmentation
 * Image dataset ordering
