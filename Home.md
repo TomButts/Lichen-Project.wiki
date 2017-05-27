@@ -8,4 +8,6 @@ The tools in this project facilitate the following processes:
 * [[Image dataset ordering|Image Ordering]]
 * [[Classifier Training and Evaluation|Classifier Training and Evaluation]]
 
-This wiki contains information about how to set up and use the project. The top level approaches to classification these tools facilitate will be explained. Finally detailed directions of how to use each tool will be provided.
+A top level guide to the possible classification approaches using these tools can be found in the [[about|About This Project]] section.
+
+An overview of how to run the tools and the required dependencies can be found in the [[setup guide|Project Setup Guide]].
