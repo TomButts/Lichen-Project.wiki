@@ -1,6 +1,6 @@
-This project has tools that facilitate two general approaches to classification of images. The main difference in the two approaches is the method of feature extraction. The 'image processing' extraction method is improved by using the segmentation tool on a dataset of images before running the image processing feature extractor. This approach is inspired by the approaches taken to image classification in plant disease classification problems [[1|http://www.ijcaonline.org/volume17/number1/pxc3872754.pdf]] [[2|http://www.sciencedirect.com/science/article/pii/S0168169909000027]].
+This project has tools that facilitate two general approaches to classification of images. The main difference in the two approaches is the method of feature extraction. The 'image processing' extraction method is improved by using the segmentation tool on a dataset of images before running the image processing feature extractor. This approach is inspired by the approaches taken to image classification in plant disease classification problems [[[1|http://www.ijcaonline.org/volume17/number1/pxc3872754.pdf]]] [[[2|http://www.sciencedirect.com/science/article/pii/S0168169909000027]]].
 
-The second feature extraction approach which was found to be more successful during research relies on using a pre-trained convolutional neural network as a general feature extractor [[3|https://arxiv.org/abs/1403.6382]]. This method does not require segmentation of images to be successful.
+The second feature extraction approach which was found to be more successful during research relies on using a pre-trained convolutional neural network as a general feature extractor [[[3|https://arxiv.org/abs/1403.6382]]]. This method does not require segmentation of images to be successful.
 
 A typical approach to classification would be as follows:
 
@@ -9,7 +9,7 @@ A typical approach to classification would be as follows:
 3. Run model selection using extracted feature set
 4. Run evaluation on trained model set
 5. Analyse results
-6. ...
+6. Implement practical model
 
 In order to extract features from an image dataset a labels file is required that specifies which class each image belongs to. This will be used during classifier training and evaluation. The [[order tool|Image Ordering]] allows a user to convert a group of named class folders to one folder of ordered images with a corresponding labels file. Both feature extractors can be applied to an ordered folder created by the order tool.
 
