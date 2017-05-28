@@ -1,4 +1,8 @@
-talk about how the tools are run from command line
+
+To run the tools in this project Python 2.7 is required. The scripts can be launched by calling the 
+script name from the command line. Many of the tools require options and arguments to be included when calling the 
+script from the command line. Details of what options are available can be found in the dedicated tool pages in this Wiki
+and by appending the -u options when calling the tool script.
 
 ### Dependencies
 
