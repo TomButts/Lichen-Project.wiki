@@ -1,4 +1,4 @@
-The tools in this project were originally created in order to research the effects of existing image processing techniques on image classification of lichen. Many of the tools can be applied to general image classification tasks with little or on adaptation.
+The tools in this project were originally created in order to research the effects of existing image processing techniques on image classification of lichen. Many of the tools can be applied to general image classification tasks with little or no adaptation.
 
 The tools in this project facilitate the following processes:
 
