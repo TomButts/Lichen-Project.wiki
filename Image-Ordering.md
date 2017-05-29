@@ -25,6 +25,6 @@ The order of the `folder_names` array will dictate the order of the output image
 
 Would create an ordered version where boat images are labeled 1, car images are labeled 2 and plane images are labeled 3.
 
-Once these steps have been completed simply run `order_images.py` without any options or arguments:
+Once these steps have been completed simply run `order_images.py` from the terminal:
 
 `python order_images.py` 
