@@ -31,3 +31,31 @@ In order to specify what model and parameters should be used during grid search 
 * `probability` - A boolean value to note if the classifier is being used in probability mode.
 
 The `probability` setting must be included even on the MLP classifier which always operates in probability mode. Loss scoring strategies must only be used if a model is being used in probability mode.
+
+## Usage
+
+To use the training tool run the `train.py` script from the terminal with the -c option and the name of the configuration file to be used. The configuration name should not include .py. For example
+
+`python train.py -c mlp_model`
+
+By using the -d option instead the tool will ignore any output directory config information and save training files to a default unique location: `/classification/output/evaluations/`.
+
+# Evaluation
+
+The evaluation tool can be ran on a folder of training files created with the training tool. The tool evaluates models and writes relevant information to csv files. These files are contained within an evaluation folder.
+
+## Output Files
+
+The following output files are created during evaluation.
+
+* `info.csv` - This file contains feature set meta information.
+* `configuration.csv` - Contains pre-processing training information.
+* `model_parameters.csv` - Contains keys evaluation data from the best models found during selection including: model parameters, model performance metrics and confusion matrices.
+
+A folder containing these files is stored within the training directory which is being evaluated.
+
+## Usage
+
+To run the evaluation tool simply run `evalution.py` from the terminal with the -n option and the path to the training folder to evaluate as an argument. For example:
+
+`python evaluate.py -n '/path/to/training/files/'`
